@@ -20,27 +20,228 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "水巻相談支援事業所",
-  "alternateName": "相談支援ゆに和",
-  "image": "https://mizumaki-aikokoro.github.io/logo.png",
-  "description": "指定特定相談支援・指定障がい児相談支援事業所。計画相談支援、障がい児相談支援を行っています。",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "猪熊4-8-31-10",
-    "addressLocality": "水巻町",
-    "addressRegion": "福岡県",
-    "postalCode": "807-0001",
-    "addressCountry": "JP"
-  },
-  "telephone": "+81-80-9193-8330",
-  "email": "aikokoro.mizumaki@gmail.com",
-  "areaServed": ["水巻町", "遠賀町", "芦屋町", "岡垣町", "遠賀郡", "福岡県"],
-  "openingHours": "Tu,We,Fr,Sa,Su 09:30-18:30",
-  "url": "https://mizumaki-aikokoro.github.io/",
-  "sameAs": ["https://soudanuniwa1331.github.io/"],
-  "parentOrganization": {"@type": "Organization", "name": "株式会社ゆに和"},
-  "keywords": "水巻相談支援事業所,相談支援ゆに和,悩み,障がい福祉,障がい福祉サービス,計画相談支援,障がい児相談支援,グループホーム"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://mizumaki-aikokoro.github.io/#org",
+      "name": "株式会社ゆに和",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "807-0001",
+        "addressRegion": "福岡県",
+        "addressLocality": "遠賀郡水巻町",
+        "streetAddress": "猪熊4-8-31-10",
+        "addressCountry": "JP"
+      },
+      "telephone": "+81-80-9193-8330",
+      "email": "uniwa1331@gmail.com",
+      "founder": {
+        "@id": "https://mizumaki-aikokoro.github.io/#manager"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://mizumaki-aikokoro.github.io/#manager",
+      "name": "水口 徳明",
+      "jobTitle": "管理者・相談支援専門員",
+      "worksFor": {
+        "@id": "https://mizumaki-aikokoro.github.io/#office"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "相談支援専門員"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "精神科看護師"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "強度行動障害支援者養成研修（実践研修）修了（令和8年3月）"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "精神障がい者を支援するための研修 修了（令和8年3月）"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "LocalBusiness",
+        "ProfessionalService"
+      ],
+      "@id": "https://mizumaki-aikokoro.github.io/#office",
+      "name": "水巻相談支援事業所",
+      "alternateName": [
+        "相談支援ゆに和",
+        "みずまき相談支援事業所"
+      ],
+      "description": "福岡県遠賀郡水巻町の指定特定相談支援事業所・指定障がい児相談支援事業所。相談支援専門員（精神科看護師）が、障がい福祉サービスを利用するためのサービス等利用計画・障害児支援利用計画の作成と定期的なモニタリングを行う。水巻町・遠賀町・芦屋町・岡垣町を中心に福岡県全域に対応。土曜・日曜も営業し、相談は原則無料。",
+      "url": "https://mizumaki-aikokoro.github.io/",
+      "image": "https://mizumaki-aikokoro.github.io/logo.png",
+      "logo": "https://mizumaki-aikokoro.github.io/logo.png",
+      "telephone": "+81-80-9193-8330",
+      "faxNumber": "+81-50-3525-9953",
+      "email": "aikokoro.mizumaki@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "807-0001",
+        "addressRegion": "福岡県",
+        "addressLocality": "遠賀郡水巻町",
+        "streetAddress": "猪熊4-8-31-10",
+        "addressCountry": "JP"
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E5%B7%BB%E7%9B%B8%E8%AB%87%E6%94%AF%E6%8F%B4%E4%BA%8B%E6%A5%AD%E6%89%80%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E9%81%A0%E8%B3%80%E9%83%A1%E6%B0%B4%E5%B7%BB%E7%94%BA%E7%8C%AA%E7%86%8A4-8-31-10",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "09:30",
+          "closes": "18:30"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "水巻町"
+        },
+        {
+          "@type": "City",
+          "name": "遠賀町"
+        },
+        {
+          "@type": "City",
+          "name": "芦屋町"
+        },
+        {
+          "@type": "City",
+          "name": "岡垣町"
+        },
+        {
+          "@type": "City",
+          "name": "中間市"
+        },
+        {
+          "@type": "City",
+          "name": "北九州市"
+        },
+        {
+          "@type": "City",
+          "name": "福岡市"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "福岡県"
+        }
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "name": "指定特定相談支援事業所 指定番号",
+          "value": "4036100289"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "指定障がい児相談支援事業所 指定番号",
+          "value": "4076100173"
+        }
+      ],
+      "foundingDate": "2026-09-01",
+      "knowsAbout": [
+        "計画相談支援",
+        "障がい児相談支援",
+        "サービス等利用計画",
+        "障害児支援利用計画",
+        "モニタリング",
+        "障がい福祉サービス",
+        "精神障がい",
+        "強度行動障害",
+        "グループホーム",
+        "就労継続支援",
+        "放課後等デイサービス"
+      ],
+      "knowsLanguage": "ja",
+      "employee": {
+        "@id": "https://mizumaki-aikokoro.github.io/#manager"
+      },
+      "parentOrganization": {
+        "@id": "https://mizumaki-aikokoro.github.io/#org"
+      },
+      "sameAs": [
+        "https://soudanuniwa1331.github.io/"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "相談支援サービス",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "JPY",
+            "description": "原則、利用者負担なし",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "指定計画相談支援",
+              "serviceType": "計画相談支援",
+              "description": "障害者総合支援法にもとづくサービス等利用計画の作成、サービス担当者会議、定期的なモニタリング"
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "JPY",
+            "description": "原則、利用者負担なし",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "指定障がい児相談支援",
+              "serviceType": "障がい児相談支援",
+              "description": "児童福祉法にもとづく障害児支援利用計画の作成と定期的なモニタリング"
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "JPY",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "基本相談支援（日常生活やご家族の悩みの相談）"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://mizumaki-aikokoro.github.io/#website",
+      "url": "https://mizumaki-aikokoro.github.io/",
+      "name": "水巻相談支援事業所",
+      "inLanguage": "ja",
+      "publisher": {
+        "@id": "https://mizumaki-aikokoro.github.io/#office"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mizumaki-aikokoro.github.io/#webpage",
+      "url": "https://mizumaki-aikokoro.github.io/",
+      "name": "水巻相談支援事業所｜水巻町・遠賀町・芦屋町・岡垣町の計画相談・障がい福祉相談支援",
+      "isPartOf": {
+        "@id": "https://mizumaki-aikokoro.github.io/#website"
+      },
+      "about": {
+        "@id": "https://mizumaki-aikokoro.github.io/#office"
+      },
+      "dateModified": "2026-11-27",
+      "inLanguage": "ja"
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -48,6 +249,94 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "計画相談支援とは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "障害者総合支援法にもとづく支援で、障がい福祉サービスを利用するときに必要な「サービス等利用計画」を相談支援専門員が作成し、利用が始まった後も定期的なモニタリング（ようすの確認と計画の見直し）を行います。水巻相談支援事業所は福岡県指定の指定特定相談支援事業所（指定番号 4036100289）です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "障がいのある子どもの相談（障がい児相談支援）もできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。児童福祉法にもとづく指定障がい児相談支援事業所（指定番号 4076100173）として、児童発達支援や放課後等デイサービスなどの通所支援を利用する際の「障害児支援利用計画」の作成と、継続的なモニタリングを行っています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "相談に料金はかかりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "計画相談支援・障がい児相談支援は、原則として利用者負担はありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どうやって相談を始めればいいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "お電話（080-9193-8330）またはメール（aikokoro.mizumaki@gmail.com）でご連絡ください。ご本人・ご家族・支援者の方、どなたからでも構いません。その後、相談支援専門員がご自宅などにうかがって面談（アセスメント）を行い、サービス等利用計画案を作成します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "受給者証をまだ持っていなくても相談できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。障がい福祉サービスの利用を市町村に申請する段階からご相談いただけます。申請の進め方がわからない場合も、まずはお電話ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "土曜日・日曜日も相談できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。営業日は火曜日・水曜日・金曜日・土曜日・日曜日で、9:30〜18:30に対応しています（祝日、8月13日〜15日、12月30日〜1月3日を除く）。営業時間外も電話等で24時間連絡が可能です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "どの地域に対応していますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "水巻町・遠賀町・芦屋町・岡垣町の遠賀郡を中心に、北九州市・中間市・福岡市など福岡県全域に対応しています。面談はご自宅などへ訪問します。JR水巻駅からのご来所が難しい方には送迎も行っています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "精神障がいや強度行動障害のある方の相談にも対応できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。相談支援専門員は精神科看護師で、強度行動障害支援者養成研修（実践研修）と、精神障がい者を支援するための研修を修了しています。精神障がい・行動障がいに関するご相談にも対応します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "セルフプランと計画相談支援の違いは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "セルフプランは、ご本人やご家族がサービス等利用計画を自分で作成する方法です。計画相談支援では、相談支援専門員が計画の作成に加えて、サービス事業所との連絡調整や、利用開始後の定期的なモニタリングを行います。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "いま利用している相談支援事業所から変更できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可能です。変更を希望する場合は、現在契約中の事業所へその旨を伝え、お住まいの市町村の窓口にもご相談ください。当事業所への変更をご希望の方は、お電話でご相談ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "新規の受け入れはできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "新規のご相談は随時お受けしています。担当の空き状況はその時々で変わるため、まずはお電話でお問い合わせください。"
+      }
+    },
     {
       "@type": "Question",
       "name": "悩み相談は、どんなことでも対応してもらえますか？",
@@ -66,10 +355,10 @@
     },
     {
       "@type": "Question",
-      "name": "相談に料金はかかりますか？",
+      "name": "「相談支援ゆに和」とはどういう関係ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "計画相談支援・障がい児相談支援は、原則として利用者負担はありません。"
+        "text": "旧「相談支援ゆに和」は令和8年（2026年）8月31日で事業を終了し、同年9月1日から水巻相談支援事業所が事業を引き継いでいます。相談支援ゆに和をご利用だった方・お探しの方は、水巻相談支援事業所（電話 080-9193-8330）へご連絡ください。"
       }
     }
   ]
@@ -672,6 +961,7 @@
       <ul>
         <li><a href="daisansha-support.html">事業所の皆さまへ（第三者サポート）</a></li>
         <li><a href="kyoiku-support.html">教育機関の皆さまへ</a></li>
+        <li><a href="#summary">ひと目でわかる</a></li>
         <li><a href="#notice">お知らせ</a></li>
         <li><a href="#nayami">悩み相談</a></li>
         <li><a href="#fukushi-guide">障がい福祉サービスとは？</a></li>
@@ -710,6 +1000,32 @@
     </div>
     <div class="hero-logo">
       <img src="logo.png" alt="水巻相談支援事業所" width="160" height="160">
+    </div>
+  </div>
+</section>
+
+<section id="summary">
+  <div class="wrap">
+    <h2 class="section-title">ひと目でわかる 水巻相談支援事業所</h2>
+    <p class="section-sub">水巻相談支援事業所は、福岡県遠賀郡水巻町にある、福岡県指定の計画相談支援・障がい児相談支援の事業所です。</p>
+    <table class="info">
+      <tr><th>どんな事業所？</th><td>障がい福祉サービスを使うために必要な「サービス等利用計画」「障害児支援利用計画」を作成し、利用開始後も定期的に見直す（モニタリング）相談支援事業所です。</td></tr>
+      <tr><th>対象</th><td>障がいのある方（身体・知的・精神・難病など）、障がいのあるお子さんとそのご家族</td></tr>
+      <tr><th>費用</th><td>原則、利用者負担はありません（無料）</td></tr>
+      <tr><th>対応地域</th><td>水巻町・遠賀町・芦屋町・岡垣町（遠賀郡）を中心に、福岡県全域</td></tr>
+      <tr><th>営業日・時間</th><td>火・水・金・土・日　9:30〜18:30（土日も営業／時間外も24時間連絡可）</td></tr>
+      <tr><th>相談する人</th><td>相談支援専門員（精神科看護師）。強度行動障害・精神障がいの支援研修を修了</td></tr>
+      <tr><th>指定番号</th><td>指定特定相談支援事業所 4036100289／指定障がい児相談支援事業所 4076100173（令和8年9月1日指定）</td></tr>
+      <tr><th>連絡先</th><td><a href="tel:08091938330">080-9193-8330</a>（ご本人・ご家族・支援者、どなたからでも）</td></tr>
+    </table>
+
+    <h3 style="color:var(--brown); font-size:1.1rem; text-align:center; margin:36px 0 16px;">水巻相談支援事業所の5つの特徴</h3>
+    <div class="cards">
+      <div class="card"><h3>土曜・日曜も相談できる</h3><p>火・水・金・土・日が営業日。平日に時間がとりにくいご家族も相談しやすく、営業時間外も24時間連絡がとれます。</p></div>
+      <div class="card"><h3>精神科看護師が担当</h3><p>相談支援専門員は精神科看護師。心の不調や精神障がい、強度行動障害のある方のご相談にも対応します。</p></div>
+      <div class="card"><h3>ご自宅へ訪問・送迎あり</h3><p>面談はご自宅などへうかがいます。JR水巻駅からのご来所が難しい方には送迎も行っています。</p></div>
+      <div class="card"><h3>相談は原則無料</h3><p>計画相談支援・障がい児相談支援は、原則として利用者負担はありません。</p></div>
+      <div class="card"><h3>福岡県内の事業所情報に強い</h3><p>福岡県60市区町村・26種別の事業所一覧を、福岡県の公表データにもとづいて掲載・更新しています。サービス選びの情報提供もお任せください。</p></div>
     </div>
   </div>
 </section>
@@ -1115,6 +1431,50 @@
   <div class="wrap">
     <h2 class="section-title">よくあるご質問</h2>
     <details class="service-accordion">
+      <summary>計画相談支援とは何ですか？</summary>
+      <p>障害者総合支援法にもとづく支援で、障がい福祉サービスを利用するときに必要な「サービス等利用計画」を相談支援専門員が作成し、利用が始まった後も定期的なモニタリング（ようすの確認と計画の見直し）を行います。水巻相談支援事業所は福岡県指定の指定特定相談支援事業所（指定番号 4036100289）です。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>障がいのある子どもの相談（障がい児相談支援）もできますか？</summary>
+      <p>はい。児童福祉法にもとづく指定障がい児相談支援事業所（指定番号 4076100173）として、児童発達支援や放課後等デイサービスなどの通所支援を利用する際の「障害児支援利用計画」の作成と、継続的なモニタリングを行っています。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>相談に料金はかかりますか？</summary>
+      <p>計画相談支援・障がい児相談支援は、原則として利用者負担はありません。詳しくは<a href="keiyaku-juuyoujikou.html">契約内容・重要事項説明書のご案内</a>をご覧ください。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>どうやって相談を始めればいいですか？</summary>
+      <p>お電話（080-9193-8330）またはメール（aikokoro.mizumaki@gmail.com）でご連絡ください。ご本人・ご家族・支援者の方、どなたからでも構いません。その後、相談支援専門員がご自宅などにうかがって面談（アセスメント）を行い、サービス等利用計画案を作成します。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>受給者証をまだ持っていなくても相談できますか？</summary>
+      <p>はい。障がい福祉サービスの利用を市町村に申請する段階からご相談いただけます。申請の進め方がわからない場合も、まずはお電話ください。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>土曜日・日曜日も相談できますか？</summary>
+      <p>はい。営業日は火曜日・水曜日・金曜日・土曜日・日曜日で、9:30〜18:30に対応しています（祝日、8月13日〜15日、12月30日〜1月3日を除く）。営業時間外も電話等で24時間連絡が可能です。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>どの地域に対応していますか？</summary>
+      <p>水巻町・遠賀町・芦屋町・岡垣町の遠賀郡を中心に、北九州市・中間市・福岡市など福岡県全域に対応しています。面談はご自宅などへ訪問します。JR水巻駅からのご来所が難しい方には送迎も行っています。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>精神障がいや強度行動障害のある方の相談にも対応できますか？</summary>
+      <p>はい。相談支援専門員は精神科看護師で、強度行動障害支援者養成研修（実践研修）と、精神障がい者を支援するための研修を修了しています。精神障がい・行動障がいに関するご相談にも対応します。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>セルフプランと計画相談支援の違いは何ですか？</summary>
+      <p>セルフプランは、ご本人やご家族がサービス等利用計画を自分で作成する方法です。計画相談支援では、相談支援専門員が計画の作成に加えて、サービス事業所との連絡調整や、利用開始後の定期的なモニタリングを行います。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>いま利用している相談支援事業所から変更できますか？</summary>
+      <p>可能です。変更を希望する場合は、現在契約中の事業所へその旨を伝え、お住まいの市町村の窓口にもご相談ください。当事業所への変更をご希望の方は、お電話でご相談ください。</p>
+    </details>
+    <details class="service-accordion">
+      <summary>新規の受け入れはできますか？</summary>
+      <p>新規のご相談は随時お受けしています。担当の空き状況はその時々で変わるため、まずはお電話でお問い合わせください。</p>
+    </details>
+    <details class="service-accordion">
       <summary>悩み相談は、どんなことでも対応してもらえますか？</summary>
       <p>障がい福祉サービスのご利用に関することはもちろん、ご本人やご家族の生活・将来のこと、心の不安など、幅広くご相談いただけます。相談支援専門員（精神科看護師）が対応します。</p>
     </details>
@@ -1123,8 +1483,8 @@
       <p>心理士（公認心理師等）の資格によるカウンセリングは行っておりません。相談支援専門員（精神科看護師）が、福祉サービスのご利用や日々の悩みのご相談をお受けしています。</p>
     </details>
     <details class="service-accordion">
-      <summary>相談に料金はかかりますか？</summary>
-      <p>計画相談支援・障がい児相談支援は、原則として利用者負担はありません。詳しくは<a href="keiyaku-juuyoujikou.html">契約内容・重要事項説明書のご案内</a>をご覧ください。</p>
+      <summary>「相談支援ゆに和」とはどういう関係ですか？</summary>
+      <p>旧「相談支援ゆに和」は令和8年（2026年）8月31日で事業を終了し、同年9月1日から水巻相談支援事業所が事業を引き継いでいます。相談支援ゆに和をご利用だった方・お探しの方は、水巻相談支援事業所（電話 080-9193-8330）へご連絡ください。</p>
     </details>
   </div>
 </section>
@@ -1159,6 +1519,7 @@
     <p>〒807-0001 福岡県遠賀郡水巻町猪熊4-8-31-10 ／ TEL：<a href="tel:08091938330">080-9193-8330</a></p>
     <p><a href="daisansha-support.html">みずまき第三者サポートセンター</a>　｜　<a href="kyoiku-support.html">教育機関の外部相談窓口</a>　｜　<a href="osusume-tosho.html">おすすめ図書</a>　｜　<a href="keiyaku-juuyoujikou.html">契約書及び重要事項説明書</a>　｜　<a href="gyakutai-boushi-shishin.html">障害者虐待の防止に関する指針</a>　｜　<a href="soudan-madoguchi-link.html">福岡県の相談窓口リンク集</a></p>
     <p style="margin-top:10px;">事業所一覧：<a href="jigyosho-list.html">全種別</a>　｜　<a href="soudan-jigyosho-list.html">相談支援事業所</a>　｜　<a href="kyotaku-kaigo-list.html">居宅介護</a>　｜　<a href="gh-list.html">グループホーム</a>　｜　<a href="shurou-b-list.html">就労継続支援B型</a>　｜　<a href="shurou-a-list.html">就労継続支援A型</a>　｜　<a href="seikatsu-kaigo-list.html">生活介護</a>　｜　<a href="houkago-day-list.html">放課後等デイサービス</a>　｜　<a href="houmon-kango-list.html">訪問看護</a></p>
+    <p>最終更新日：2026年11月27日</p>
     <p>&copy; 2026 水巻相談支援事業所</p>
   </div>
 </footer>
