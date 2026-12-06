@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="lxIzrqJ7AAdJKoxdr_FoeU9lhhhn9HFt2y1qaPcwz3Q" />
 <title>水巻相談支援事業所｜水巻町・遠賀町・芦屋町・岡垣町の計画相談・障がい福祉相談支援</title>
-<meta name="description" content="福岡県遠賀郡水巻町の指定特定相談支援・指定障がい児相談支援事業所「水巻相談支援事業所」。水巻町・遠賀町・芦屋町・岡垣町を中心に、計画相談支援（サービス等利用計画の作成・モニタリング）と障がい児相談支援を福岡県全域で行っています。相談支援専門員・精神科看護師が寄り添って対応。電話 080-9193-8330">
+<meta name="description" content="水巻町の計画相談支援・障がい児相談支援。障がい福祉サービスの利用相談は原則無料です。相談支援専門員（精神科看護師）が寄り添います。電話 080-9193-8330">
 <meta name="keywords" content="水巻町 障がい福祉,遠賀町 相談支援,芦屋町 障がい福祉,岡垣町 相談支援,遠賀郡 障がい福祉サービス,計画相談支援,障がい児相談支援,相談支援専門員,精神科看護師,水巻相談支援事業所,相談支援ゆに和,悩み,障がい福祉,障がい福祉サービス,グループホーム">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://mizumaki-aikokoro.github.io/">
@@ -534,6 +534,14 @@
     box-shadow: 0 5px 16px rgba(94,138,88,0.3);
   }
   .hero-cta.sub:hover { box-shadow: 0 8px 20px rgba(94,138,88,0.4); }
+  .hero-cta.tel { font-size: 1.1rem; }
+  .hero-cta-note { font-size: 0.82rem; color: var(--text-sub); margin: 8px 0 0; }
+  .call-bar { display: none; }
+  @media (max-width: 600px) {
+    .call-bar { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: #fff; border-top: 1px solid var(--line); padding: 8px 12px; box-shadow: 0 -4px 12px rgba(0,0,0,0.08); }
+    .call-bar a { display: block; text-align: center; font-weight: 800; font-size: 1.05rem; color: #fff; text-decoration: none; background: linear-gradient(135deg, var(--salmon) 0%, var(--salmon-dark) 100%); border-radius: 30px; padding: 10px 0; }
+    body { padding-bottom: 64px; }
+  }
 
   .featured-links { padding: 8px 0 40px; }
   .featured-grid {
@@ -992,6 +1000,11 @@
       <div class="area-tags">
         <span>水巻町</span><span>遠賀町</span><span>芦屋町</span><span>岡垣町</span><span>遠賀郡</span><span>福岡県全域</span>
       </div>
+      <div class="hero-cta-group hero-cta-main">
+        <a class="hero-cta tel" href="tel:08091938330">☎ 電話で相談する　080-9193-8330（原則無料）</a>
+        <a class="hero-cta sub" href="#flow">📝 ご利用の流れを見る</a>
+      </div>
+      <p class="hero-cta-note">受付：火・水・金・土・日 9:30〜18:30　／　ご本人・ご家族・支援者、どなたからでもどうぞ</p>
       <div class="hero-cta-group">
         <a class="hero-cta" href="jigyosho-list.html">📋 障がい福祉サービス等事業所一覧を見る（福岡県60市区町村・26種別）</a>
         <a class="hero-cta sub" href="daisansha-support.html">🤝 事業所の皆さまへ：みずまき第三者サポートセンター</a>
@@ -1523,5 +1536,6 @@
   </div>
 </footer>
 
+<div class="call-bar"><a href="tel:08091938330">☎ 電話で相談する（原則無料）</a></div>
 </body>
 </html>
