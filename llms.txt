@@ -32,12 +32,15 @@
 ## 主なページ
 
 - [トップページ（事業所概要・よくあるご質問）](https://mizumaki-aikokoro.github.io/)
-- [ご利用の流れ（動画あり）](https://mizumaki-aikokoro.github.io/#flow)
-- [よくあるご質問](https://mizumaki-aikokoro.github.io/#faq)
+- [サービス内容とご利用の流れ（動画あり）](https://mizumaki-aikokoro.github.io/service-flow.html)
+- [よくあるご質問（14問）](https://mizumaki-aikokoro.github.io/faq.html)
+- [障がい福祉サービスとは？](https://mizumaki-aikokoro.github.io/fukushi-guide.html)
+- [対応エリア（水巻町・遠賀町・芦屋町・岡垣町ほか福岡県全域）](https://mizumaki-aikokoro.github.io/area.html)
+- [事業所概要・会社概要（指定番号・アクセス）](https://mizumaki-aikokoro.github.io/about.html)
 - [福岡県の計画相談支援事業所一覧（60市区町村）](https://mizumaki-aikokoro.github.io/soudan-jigyosho-list.html)
 - [障がい福祉サービス等事業所一覧（全26種別）](https://mizumaki-aikokoro.github.io/jigyosho-list.html)
 - [福岡県の相談窓口リンク集](https://mizumaki-aikokoro.github.io/soudan-madoguchi-link.html)
 - [契約書及び重要事項説明書](https://mizumaki-aikokoro.github.io/keiyaku-juuyoujikou.html)
 - [みずまき第三者サポートセンター（福祉事業所向け）](https://mizumaki-aikokoro.github.io/daisansha-support.html)
 
-最終更新: 2026-11-27
+最終更新: 2026-12-07
