@@ -38,9 +38,11 @@
 - [対応エリア（水巻町・遠賀町・芦屋町・岡垣町ほか福岡県全域）](https://mizumaki-aikokoro.github.io/area.html)
 - [事業所概要・会社概要（指定番号・アクセス）](https://mizumaki-aikokoro.github.io/about.html)
 - [福岡県の計画相談支援事業所一覧（60市区町村）](https://mizumaki-aikokoro.github.io/soudan-jigyosho-list.html)
-- [障がい福祉サービス等事業所一覧（全26種別）](https://mizumaki-aikokoro.github.io/jigyosho-list.html)
+- [障がい福祉サービス等事業所一覧（全種別。児童発達支援・放課後等デイサービスを含む）](https://mizumaki-aikokoro.github.io/jigyosho-list.html)
+- [児童発達支援事業所一覧（福岡県）](https://mizumaki-aikokoro.github.io/jidou-hattatsu-list.html)
+- [放課後等デイサービス事業所一覧（福岡県）](https://mizumaki-aikokoro.github.io/houkago-day-list.html)
 - [福岡県の相談窓口リンク集](https://mizumaki-aikokoro.github.io/soudan-madoguchi-link.html)
 - [契約書及び重要事項説明書](https://mizumaki-aikokoro.github.io/keiyaku-juuyoujikou.html)
 - [みずまき第三者サポートセンター（福祉事業所向け）](https://mizumaki-aikokoro.github.io/daisansha-support.html)
 
-最終更新: 2026-12-07
+最終更新: 2026-12-12
